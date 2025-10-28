@@ -23,6 +23,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+    <head>
+      <script 
+    src="https://staging.smalltech.in/embed.js"
+    data-chat-url="https://staging.smalltech.in/embed"
+    async
+  ></script>
+    </head>
       <body
         className={`${montserrat.variable} antialiased min-h-screen flex flex-col`}
       >
